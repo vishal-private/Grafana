@@ -1,0 +1,1 @@
+100 * (1 - node_filesystem_avail_bytes{job="node", mountpoint=~"/|/data"} / node_filesystem_size_bytes{job="node", mountpoint=~"/|/data"})
